@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1,
+        "name": "Fried Rice",
+        "category": "Main Course",
+        "price": 25000,
+        "is_available": true
+    },
+    {
+        "id": 2,
+        "name": "Iced Tea",
+        "category": "Beverage",
+        "price": 8000,
+        "is_available": true
+    },
+    {
+        "id": 3,
+        "name": "French Fries",
+        "category": "Snack",
+        "price": 15000.0,
+        "is_available": true
+    },
+    {
+        "name": "Chicken Steak",
+        "category": "Main Course",
+        "price": 35000.0,
+        "is_available": true,
+        "id": 4
+    }
+]
