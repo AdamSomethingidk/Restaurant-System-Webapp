@@ -15,7 +15,6 @@ function MenuPage() {
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState('')
 
-  // Retrieve menu items when the page loads
   const fetchMenu = async () => {
     try {
       setLoading(true)
@@ -34,7 +33,6 @@ function MenuPage() {
     fetchMenu()
   }, [])
 
-  // Update form fields
   const handleChange = (event) => {
     const { name, value, type, checked } = event.target
 
@@ -44,7 +42,6 @@ function MenuPage() {
     })
   }
 
-  // Add or update a menu item
   const handleSubmit = async (event) => {
     event.preventDefault()
 
@@ -69,7 +66,6 @@ function MenuPage() {
     }
   }
 
-  // Load an existing item into the form
   const handleEdit = (item) => {
     setEditingId(item.id)
 
@@ -81,7 +77,6 @@ function MenuPage() {
     })
   }
 
-  // Delete a menu item
   const handleDelete = async (id) => {
     const confirmed = window.confirm(
       'Are you sure you want to delete this menu item?'
@@ -107,17 +102,12 @@ function MenuPage() {
     <div className="min-h-screen bg-background p-8">
       <div className="mx-auto max-w-6xl">
 
-        {/* Page heading */}
         <div className="mb-8">
           <h1 className="text-3xl font-bold text-secondary">
             Menu Management
           </h1>
-          <p className="mt-2 text-gray-500">
-            Manage your restaurant's food and beverage menu.
-          </p>
         </div>
 
-        {/* Add / Edit form */}
         <section className="mb-8 rounded-xl bg-white p-6 shadow-sm">
           <h2 className="mb-5 text-xl font-semibold text-secondary">
             {editingId !== null ? 'Edit Menu Item' : 'Add New Menu Item'}
@@ -137,7 +127,7 @@ function MenuPage() {
                   onChange={handleChange}
                   required
                   className="w-full rounded-lg border border-gray-300 px-3 py-2 outline-none focus:border-primary"
-                  placeholder="e.g. Fried Rice"
+                  placeholder="Example: fried rice"
                 />
               </div>
 
@@ -152,7 +142,7 @@ function MenuPage() {
                   onChange={handleChange}
                   required
                   className="w-full rounded-lg border border-gray-300 px-3 py-2 outline-none focus:border-primary"
-                  placeholder="e.g. Main Course"
+                  placeholder="Example: Main Course"
                 />
               </div>
 
@@ -169,7 +159,7 @@ function MenuPage() {
                   step="0.01"
                   required
                   className="w-full rounded-lg border border-gray-300 px-3 py-2 outline-none focus:border-primary"
-                  placeholder="e.g. 25000"
+                  placeholder="example: 25000"
                 />
               </div>
 
@@ -183,7 +173,7 @@ function MenuPage() {
                   className="h-4 w-4 accent-primary"
                 />
                 <label htmlFor="is_available" className="text-sm">
-                  Available for ordering
+                  Available
                 </label>
               </div>
             </div>
