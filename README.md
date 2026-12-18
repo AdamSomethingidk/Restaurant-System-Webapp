@@ -1,21 +1,18 @@
 ***Restaurant System***
 
 **1. Tech Stack**
-
-Frontend
+*Frontend*
 - React
 - Vite
 - Javascript
 - Tailwind CSS
 - Axios
 - Lucide React
-
-Backend
+*Backend*
 - Python 3.12
 - Django
 - Django REST Framework
-
-Storage
+*Storage*
 - JSON / Python Dict
 
 **2. Requirements**
@@ -23,3 +20,9 @@ Storage
 - Node JS
 - NPM
 - Python 3.12
+
+**3. Instalasi**
+*1. Clone repository*
+```
+git clone https://github.com/AdamSomethingidk/Restaurant-System-Webapp.git
+```
