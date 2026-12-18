@@ -26,3 +26,4 @@
 - Node JS
 - npm
 - Python 3.12
+- conda
