@@ -14,6 +14,7 @@
 - Python 3.12
 - Django
 - Django REST Framework
+- django-cors-headers
 
 *Storage*
 - JSON / Python Dict
@@ -23,13 +24,5 @@
 
 - GIT
 - Node JS
-- NPM
+- npm
 - Python 3.12
-
-
-**3. Instalasi**
-
-*1. Clone repository*
-```
-git clone https://github.com/AdamSomethingidk/Restaurant-System-Webapp.git
-```
