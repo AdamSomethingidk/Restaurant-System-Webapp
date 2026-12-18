@@ -1,6 +1,6 @@
-**Restaurant System**
+***Restaurant System***
 
-*1. Tech Stack*
+**1. Tech Stack**
 
 Frontend
 - React
@@ -18,7 +18,7 @@ Backend
 Storage
 - JSON / Python Dict
 
-*2. Requirements*
+**2. Requirements**
 - GIT
 - Node JS
 - NPM
